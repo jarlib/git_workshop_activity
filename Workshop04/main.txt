@@ -10,6 +10,7 @@ Psuedo code starts below:
 set CLOCK to 100 Hz
 
 // Complete some polling task
+poll
 
 // TODO: Aaron to fix polling task, please delete this comment when fixed
  I have made all these changes
@@ -17,3 +18,5 @@ set CLOCK to 100 Hz
 hdhdh
 
 // TODO: Ben's feature to be added below, please delete this comment when added
+
+did all of this other stuff
